@@ -158,7 +158,7 @@ def build():
             stderr=subprocess.STDOUT,
         )
         subprocess.run(
-            ["zip", "-qr", "../" + pkg + ".zip", "."],
+            ["zip", "-Xqr", "../" + pkg + ".zip", "."],
             cwd="./dist/" + pkg,
             text=True,
             check=True,
